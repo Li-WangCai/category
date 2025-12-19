@@ -1,0 +1,9 @@
+- C是一个范畴，A $\in$ Obj(C)。Hom(A,-)是一个[[协变函子]],将C映射到Set范畴。为避免和态射符号Hom(A,B)混淆，我将态射集合都标明$Hom_C(A,B)$，没有下标的是协变函子。一个新范畴D是Set的子范畴，Obj(D)={$Hom_C(X,Y)|X,Y \in Obj(C)$}, Mor(D)由下面的方法构造。
+	- 对象映射：它将对象A映射到一个集合，这个集合由A发出的所有态射构成。既Hom(A,-)： X$\in$Obj(C)->$Hom_C(A,X)\,\in Obj(Set)$。可以记为 Hom(A,-)(X)=$Hom_C(A,X)$.
+	- 态射映射: $f_{X \to Y} \in Hom_C(X,Y)$, Hom(A,-) 将$f_{X \to Y}$映射到 一个$Hom_C(A,X)$到集合$Hom_C(A,Y)$的映射g，g将集合Hom(A,X)中的任何一个元素 $h_{A \to X}$ 变成 $f_{X \to Y}h_{A \to X}$。
+	- 可以记为$Hom(A,-)(f_{X \to Y} \in Hom_C(X,Y): f_{X \to Y} \in  Hom_C(X,Y) \to \{f_{X \to Y} \bar{h}_{A \to X} \in Hom_D(Hom_C(A,X),Hom_C(A,Y)) | h_{A \to X} \in Hom_C(A,X)\} \in Obj(Set)$
+- Hom(-,A)：A->Hom(B,A)。既Hom(-,B)是一个[[逆变函子]]。它将对象A映射到一个集合，这个集合由所有到达A的态射构成。
+	- 对象映射：它将对象A映射到一个集合，这个集合由到达A的所有态射构成。既Hom(-,A)： X$\in$Obj(C)->$Hom_C(X,A)\,\in Obj(D)$。可以记为 Hom(-,A)(X)=$Hom_C(X,A)$.
+	- 态射映射: $f_{X \to Y} \in Hom_C(X,Y)$, Hom(-,A) 将$f_{X \to Y}$映射到 一个集合Hom(Y,A)到集合Hom(X,A)的映射g，g将任何一个 $h_{Y \to A} \in Hom_C(Y,A)$ 变成 $h_{Y \to A} f_{X \to Y} \in Hom_C(X,A)$。可以记为$Hom(-,A)(f_{X \to Y} \in Obj(C)): f_{X \to Y} \in Obj(C) \to \{f_{X \to Y} h_{A \to X} | h_{A \to X} \in Hom_C(A,X)\} \in Obj(Set)$
+- Hom(A,-)和Hom(-,A)都是属于C到Set的函子
+-
